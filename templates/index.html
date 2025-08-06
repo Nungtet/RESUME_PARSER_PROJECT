@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Resume Filter</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Resume Filter</h1>
+        <div class="upload-area" id="upload-area">
+            <p>Upload your resume</p>
+            <input type="file" id="file-input" accept=".pdf,.docx,.txt">
+        </div>
+
+        <div class="options">
+            <label><input type="checkbox" value="name" checked> Name</label>
+            <label><input type="checkbox" value="email" checked> Email</label>
+            <label><input type="checkbox" value="phone" checked> Phone</label>
+            <label><input type="checkbox" value="skills" checked> Skills</label>
+        </div>
+
+        <button id="extract-btn" disabled>Extract</button>
+
+        <div id="results"></div>
+    </div>
+    <script src="{{ url_for('static', filename='main.js') }}"></script>
+</body>
+</html>
